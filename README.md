@@ -238,6 +238,7 @@ Tools for tracing, evaluating, debugging, and operating LLM, RAG, and agent appl
 - [continuous-eval](https://github.com/relari-ai/continuous-eval): Open-source data-driven evaluation framework for LLM-powered applications, covering retrieval, generation, and end-to-end pipeline quality metrics.
 - [UQLM](https://github.com/cvs-health/uqlm): Apache-2.0 Python package for uncertainty quantification in LLMs, detecting hallucinations and low-confidence outputs in production agent workflows.
 - [APIPark](https://github.com/APIParkLab/APIPark): Cloud-native AI and API gateway for unified LLM provider management, request routing, load balancing, multi-model failover, usage analytics, and API governance.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi): Compare corresponding agent steps across n8n runs and inspect the observations underlying a reported usage change.
 
 ## AI Serving and Inference Operations
 
